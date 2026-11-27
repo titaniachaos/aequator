@@ -44,7 +44,7 @@ This time, we had been invited to Ms Öttl’s class of trainee drugstore assist
 
 The class was already in the room, while Bianca and Ms Öttl were still outside. Titania wasn’t going to miss an opportunity like that. She burst into the classroom on her own, leaving the students to wonder what this strange figure could possibly want from them. Their initial scepticism was quite understandable. They were curious all the same.
 
-<MediaFigure id="aequator-schule-2026-11-25-klassenzimmer-video" lang="en" playsinline :width="720" :height="812" />
+<MediaFigure id="aequator-schule-2026-11-25-klassenzimmer-video" lang="en" playsinline autoplay-visible :width="720" :height="812" />
 
 <MediaFigure id="aequator-schule-2026-11-25-gespraech" lang="en" playsinline :width="764" :height="960" />
 
@@ -52,7 +52,7 @@ Then it was the lab coat’s turn. Bianca showed how it had been cut and sewn to
 
 The coat gave us **652 centimetres**!
 
-<MediaFigure id="aequator-schule-2026-11-25-laborkittel-video" lang="en" playsinline :width="720" :height="970" />
+<MediaFigure id="aequator-schule-2026-11-25-laborkittel-video" lang="en" playsinline autoplay-visible :width="720" :height="970" />
 
 <MediaFigure id="aequator-schule-2026-11-25-stofflaengen" lang="en" playsinline :width="733" :height="960" />
 
@@ -62,9 +62,11 @@ And that is exactly what happened that morning. Students from the class we had b
 
 Other tasks found willing hands, too. One student sat down at the teacher’s desk and took handwritten notes. Another began taking photos and filming. Then he suggested editing the footage into videos for Instagram and our website.
 
+<MediaFigure id="aequator-schule-2026-11-25-schuelerbeitrag" lang="en" playsinline autoplay-visible :width="320" :height="568" />
+
 We were particularly pleased about that. After all, we want the students to bring in their own ideas as well as take part in ours.
 
-<MediaFigure id="aequator-schule-2026-11-25-begegnung-video" lang="en" playsinline :width="720" :height="948" />
+<MediaFigure id="aequator-schule-2026-11-25-begegnung-video" lang="en" playsinline autoplay-visible :width="720" :height="948" />
 
 To finish, we visited the class we had been working with so far. Among other things, we talked about **21 April 2027**. On that day, we would like to wrap the Äquatormaßband around the school building. There is plenty to think about before then: How long is the route? How many steps will it take? What might happen along the way? Perhaps there will be several activity stations. The students should help shape the plans.
 
