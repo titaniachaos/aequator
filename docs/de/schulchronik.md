@@ -46,13 +46,11 @@ Die Klasse saß schon im Raum, Bianca und Frau Öttl waren noch draußen. Eine G
 
 <MediaFigure id="aequator-schule-2026-11-25-klassenzimmer-video" lang="de" playsinline autoplay-visible :width="720" :height="812" />
 
-<MediaFigure id="aequator-schule-2026-11-25-gespraech" lang="de" playsinline :width="764" :height="960" />
-
 Dann kam der Laborkittel an die Reihe. Bianca zeigte, wie er geschnitten und zusammengenäht war, und zerlegte ihn mit den Jugendlichen in seine Einzelteile. Schließlich machten sich etwa fünf von ihnen daran, die Stoffstücke aneinander und an unser Äquatormaßband zu nähen. So wurde in einer Drogistenklasse ganz nebenbei etwas über Schneiderei gelernt.
 
-**652 Zentimeter** hat uns der Kittel eingebracht!
-
 <MediaFigure id="aequator-schule-2026-11-25-laborkittel-video" lang="de" playsinline autoplay-visible :width="720" :height="970" />
+
+**652 Zentimeter** hat uns der Kittel eingebracht!
 
 <MediaFigure id="aequator-schule-2026-11-25-stofflaengen" lang="de" playsinline :width="733" :height="960" />
 
@@ -65,8 +63,6 @@ Auch andere Aufgaben fanden ihre Abnehmer. Eine Schülerin setzte sich an den Le
 <MediaFigure id="aequator-schule-2026-11-25-schuelerbeitrag" lang="de" playsinline autoplay-visible :width="320" :height="568" />
 
 Darüber haben wir uns besonders gefreut. Schließlich sollen die Jugendlichen nicht nur bei unseren Ideen mitmachen, sondern auch ihre eigenen einbringen.
-
-<MediaFigure id="aequator-schule-2026-11-25-begegnung-video" lang="de" playsinline autoplay-visible :width="720" :height="948" />
 
 Zum Abschluss besuchten wir noch unsere bisherige Klasse. Dort ging es unter anderem um den **21. April 2027**. An diesem Tag möchten wir das Schulgebäude mit dem Äquatormaßband umrunden. Bis dahin gibt es einiges zu überlegen: Wie lang ist der Weg? Wie viele Schritte braucht man? Was könnte unterwegs passieren? Vielleicht entstehen mehrere Stationen. Die Jugendlichen sollen mitplanen.
 
