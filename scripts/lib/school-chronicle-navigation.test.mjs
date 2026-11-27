@@ -25,3 +25,12 @@ test('English chronicle switches to German and avoids a missing Bulgarian page',
   assert.equal(schoolChronicleLocaleLink({}, route, 'de'), '/de/schulchronik#besuch-2026-10-21')
   assert.equal(schoolChronicleLocaleLink({}, route, 'bg'), '/bg/')
 })
+
+test('third visit preserves its anchor in both published chronicle languages', () => {
+  for (const relativePath of ['de/schulchronik.md', 'schulchronik.md']) {
+    const route = { data: { relativePath }, hash: '#besuch-2026-11-25' }
+    assert.equal(schoolChronicleLocaleLink({}, route, 'root'), '/schulchronik#besuch-2026-11-25')
+    assert.equal(schoolChronicleLocaleLink({}, route, 'de'), '/de/schulchronik#besuch-2026-11-25')
+    assert.equal(schoolChronicleLocaleLink({}, route, 'bg'), '/bg/')
+  }
+})

@@ -376,6 +376,183 @@
         "de": "Eine Schülerin dreht sich vor der Tafel; der helle Kreisrock breitet sich um sie aus."
       },
       "aspectRatio": "540 / 960"
+    },
+    {
+      "stableId": "aequator-schule-2026-11-25-gespraech",
+      "type": "image",
+      "sourceUrl": "https://titaniachaos.com/images/media/aequator-schule-2026-11-25-gespraech.webp",
+      "title": {
+        "de": "Titania und eine Schülerin am Lehrertisch.",
+        "en": "Titania and a student at the teacher’s desk.",
+        "bg": "Титания и ученичка до учителската маса."
+      },
+      "date": "2026-11-25",
+      "place": {
+        "de": "Wien",
+        "en": "Vienna",
+        "bg": "Виена"
+      },
+      "creator": "Tatiana Petkova",
+      "consentStatus": "approved",
+      "caption": {
+        "de": "Titania und eine Schülerin am Lehrertisch.",
+        "en": "Titania and a student at the teacher’s desk.",
+        "bg": "Титания и ученичка до учителската маса."
+      },
+      "altText": {
+        "de": "Titania mit ausgebreiteten Armen hinter einer lachenden Schülerin am Lehrertisch.",
+        "en": "Titania with her arms spread behind a laughing student at the teacher’s desk.",
+        "bg": "Титания с разперени ръце зад смееща се ученичка на учителската маса."
+      },
+      "aspectRatio": "2026 / 2547"
+    },
+    {
+      "stableId": "aequator-schule-2026-11-25-bianca-titania",
+      "type": "image",
+      "sourceUrl": "https://titaniachaos.com/images/media/aequator-schule-2026-11-25-bianca-titania.webp",
+      "title": {
+        "de": "Bianca und Titania beim dritten Schulbesuch.",
+        "en": "Bianca and Titania on their third school visit.",
+        "bg": "Бианка и Титания при третото посещение в училището."
+      },
+      "date": "2026-11-25",
+      "place": {
+        "de": "Wien",
+        "en": "Vienna",
+        "bg": "Виена"
+      },
+      "creator": "Tatiana Petkova",
+      "consentStatus": "approved",
+      "caption": {
+        "de": "Bianca und Titania beim dritten Schulbesuch.",
+        "en": "Bianca and Titania on their third school visit.",
+        "bg": "Бианка и Титания при третото посещение в училището."
+      },
+      "altText": {
+        "de": "Bianca und Titania vor der Tafel, eine Schülerin sitzt im Vordergrund.",
+        "en": "Bianca and Titania in front of the blackboard, with a student seated in the foreground.",
+        "bg": "Бианка и Титания пред дъската, с ученичка на преден план."
+      },
+      "aspectRatio": "3379 / 3024"
+    },
+    {
+      "stableId": "aequator-schule-2026-11-25-stofflaengen",
+      "type": "image",
+      "sourceUrl": "https://titaniachaos.com/images/media/aequator-schule-2026-11-25-stofflaengen.webp",
+      "title": {
+        "de": "Die Längen der einzelnen Stoffstücke ergeben zusammen 652 Zentimeter.",
+        "en": "The lengths of the individual pieces of fabric add up to 652 centimetres.",
+        "bg": "Дължините на отделните парчета плат са общо 652 сантиметра."
+      },
+      "date": "2026-11-25",
+      "place": {
+        "de": "Wien",
+        "en": "Vienna",
+        "bg": "Виена"
+      },
+      "creator": "Tatiana Petkova",
+      "consentStatus": "approved",
+      "caption": {
+        "de": "Die Längen der einzelnen Stoffstücke ergeben zusammen 652 Zentimeter.",
+        "en": "The lengths of the individual pieces of fabric add up to 652 centimetres.",
+        "bg": "Дължините на отделните парчета плат са общо 652 сантиметра."
+      },
+      "altText": {
+        "de": "Eine Schülerin vor der Tafel mit den addierten Stofflängen und der Summe 652 cm.",
+        "en": "A student in front of the blackboard showing the fabric lengths added together, totalling 652 cm.",
+        "bg": "Ученичка пред дъската със събраните дължини на плата и общ резултат 652 см."
+      },
+      "aspectRatio": "2937 / 3846"
+    },
+    {
+      "stableId": "aequator-schule-2026-11-25-begegnung-video",
+      "type": "video_file",
+      "sourceUrl": "https://titaniachaos.com/images/media/aequator-schule-2026-11-25-begegnung-video.mp4",
+      "posterUrl": "https://titaniachaos.com/images/media/aequator-schule-2026-11-25-begegnung-video.webp",
+      "title": {
+        "de": "Titania spricht mit der neu besuchten Klasse über das Äquatormaßband.",
+        "en": "Titania talks with the new class about the Äquatormaßband.",
+        "bg": "Титания разговаря с новия клас за Екваторната лента."
+      },
+      "date": "2026-11-25",
+      "place": {
+        "de": "Wien",
+        "en": "Vienna",
+        "bg": "Виена"
+      },
+      "creator": "Tatiana Petkova",
+      "consentStatus": "approved",
+      "caption": {
+        "de": "Titania spricht mit der neu besuchten Klasse über das Äquatormaßband.",
+        "en": "Titania talks with the new class about the Äquatormaßband.",
+        "bg": "Титания разговаря с новия клас за Екваторната лента."
+      },
+      "altText": {
+        "de": "Titania steht zwischen den Tischen und wendet sich an die Jugendlichen.",
+        "en": "Titania stands between the desks, addressing the students.",
+        "bg": "Титания стои между чиновете и се обръща към учениците."
+      },
+      "aspectRatio": "1078 / 1420"
+    },
+    {
+      "stableId": "aequator-schule-2026-11-25-klassenzimmer-video",
+      "type": "video_file",
+      "sourceUrl": "https://titaniachaos.com/images/media/aequator-schule-2026-11-25-klassenzimmer-video.mp4",
+      "posterUrl": "https://titaniachaos.com/images/media/aequator-schule-2026-11-25-klassenzimmer-video.webp",
+      "title": {
+        "de": "Die erste Begegnung mit der Drogistenklasse.",
+        "en": "Meeting the class of trainee drugstore assistants.",
+        "bg": "Първа среща с класа за дрогеристи."
+      },
+      "date": "2026-11-25",
+      "place": {
+        "de": "Wien",
+        "en": "Vienna",
+        "bg": "Виена"
+      },
+      "creator": "Tatiana Petkova",
+      "consentStatus": "approved",
+      "caption": {
+        "de": "Die erste Begegnung mit der Drogistenklasse.",
+        "en": "Meeting the class of trainee drugstore assistants.",
+        "bg": "Първа среща с класа за дрогеристи."
+      },
+      "altText": {
+        "de": "Titania bewegt sich durch das Klassenzimmer zwischen den besetzten Tischen.",
+        "en": "Titania moves through the classroom between the occupied desks.",
+        "bg": "Титания се движи из класната стая между заетите чинове."
+      },
+      "aspectRatio": "1080 / 1218"
+    },
+    {
+      "stableId": "aequator-schule-2026-11-25-laborkittel-video",
+      "type": "video_file",
+      "sourceUrl": "https://titaniachaos.com/images/media/aequator-schule-2026-11-25-laborkittel-video.mp4",
+      "posterUrl": "https://titaniachaos.com/images/media/aequator-schule-2026-11-25-laborkittel-video.webp",
+      "title": {
+        "de": "Der Laborkittel wurde in einen langen Stoffstreifen zerlegt.",
+        "en": "The lab coat was cut into a long strip of fabric.",
+        "bg": "Лабораторната престилка беше разрязана на дълга лента плат."
+      },
+      "date": "2026-11-25",
+      "place": {
+        "de": "Wien",
+        "en": "Vienna",
+        "bg": "Виена"
+      },
+      "creator": "Tatiana Petkova",
+      "consentStatus": "approved",
+      "caption": {
+        "de": "Der Laborkittel wurde in einen langen Stoffstreifen zerlegt.",
+        "en": "The lab coat was cut into a long strip of fabric.",
+        "bg": "Лабораторната престилка беше разрязана на дълга лента плат."
+      },
+      "altText": {
+        "de": "Eine Schülerin schneidet den weißen Laborkittel in Streifen, während Bianca den Stoff hält.",
+        "en": "A student cuts the white lab coat into strips while Bianca holds the fabric.",
+        "bg": "Ученичка реже бялата лабораторна престилка на ленти, докато Бианка държи плата."
+      },
+      "aspectRatio": "1080 / 1454"
     }
   ],
   "tbd": [

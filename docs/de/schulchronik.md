@@ -26,10 +26,57 @@ Schon am 10. und 17. Juni 2026 gab es erste Begegnungen mit einer Klasse – im 
 
 Berichte
 
+- [25. November 2026 · Ein Laborkittel für den Äquator](#besuch-2026-11-25)
 - [11. November 2026 · Von Projektplänen, Stuhlkreisen und Kreisröcken](#besuch-2026-11-11)
 - [21. Oktober 2026 · Äquatormaßband macht Schule](#besuch-2026-10-21)
 
 </nav>
+
+<article class="chronicle-entry" aria-labelledby="besuch-2026-11-25">
+
+## 25. November 2026 · Ein Laborkittel für den Äquator {#besuch-2026-11-25}
+
+<p class="chronicle-byline">Ein Bericht von Titania Chaos</p>
+
+Langsam werden wir an der Berufsschule für Handel und Reisen bekannt! Bei unserem dritten Besuch wurden wir bereits im Treppenhaus von Jugendlichen erkannt und angesprochen.
+
+Diesmal waren wir in die Drogistenklasse von Frau Öttl eingeladen. Sie feiert heuer ihr zehnjähriges Berufsjubiläum und hatte beschlossen, ihren weißen Laborkittel dem Äquatormaßband zu schenken.
+
+Die Klasse saß schon im Raum, Bianca und Frau Öttl waren noch draußen. Eine Gelegenheit, die sich Titania nicht entgehen ließ. Sie stürmte allein ins Klassenzimmer und stellte die Jugendlichen vor die Frage, was diese seltsame Gestalt wohl von ihnen wollte. Die anfängliche Skepsis war durchaus verständlich. Neugierig waren sie trotzdem.
+
+<MediaFigure id="aequator-schule-2026-11-25-klassenzimmer-video" lang="de" playsinline :width="720" :height="812" />
+
+<MediaFigure id="aequator-schule-2026-11-25-gespraech" lang="de" playsinline :width="764" :height="960" />
+
+Dann kam der Laborkittel an die Reihe. Bianca zeigte, wie er geschnitten und zusammengenäht war, und zerlegte ihn mit den Jugendlichen in seine Einzelteile. Schließlich machten sich etwa fünf von ihnen daran, die Stoffstücke aneinander und an unser Äquatormaßband zu nähen. So wurde in einer Drogistenklasse ganz nebenbei etwas über Schneiderei gelernt.
+
+**652 Zentimeter** hat uns der Kittel eingebracht!
+
+<MediaFigure id="aequator-schule-2026-11-25-laborkittel-video" lang="de" playsinline :width="720" :height="970" />
+
+<MediaFigure id="aequator-schule-2026-11-25-stofflaengen" lang="de" playsinline :width="733" :height="960" />
+
+Während Bianca nähte und erklärte, unterhielt ich mich mit den anderen Jugendlichen. Wir sprachen darüber, warum wir dieses schier endlose Band überhaupt machen. Wir möchten, dass Menschen eigene Stoffe und deren Geschichten mitbringen, etwas voneinander erfahren und miteinander ins Gespräch kommen. Auch mit Menschen, denen sie sonst vielleicht nie begegnet wären.
+
+Und genau dazu kam es an diesem Vormittag. Jugendliche aus unserer bisherigen Klasse gesellten sich dazu. Die beiden Gruppen kannten einander noch nicht, saßen aber bald gemeinsam am Stoffband und nähten.
+
+Auch andere Aufgaben fanden ihre Abnehmer. Eine Schülerin setzte sich an den Lehrertisch und führte handschriftlich Protokoll. Ein anderer Jugendlicher begann zu fotografieren und zu filmen. Und dann kam von ihm selbst der Vorschlag, das Material zu schneiden und daraus Videos für Instagram und unsere Website zu machen.
+
+Darüber haben wir uns besonders gefreut. Schließlich sollen die Jugendlichen nicht nur bei unseren Ideen mitmachen, sondern auch ihre eigenen einbringen.
+
+<MediaFigure id="aequator-schule-2026-11-25-begegnung-video" lang="de" playsinline :width="720" :height="948" />
+
+Zum Abschluss besuchten wir noch unsere bisherige Klasse. Dort ging es unter anderem um den **21. April 2027**. An diesem Tag möchten wir das Schulgebäude mit dem Äquatormaßband umrunden. Bis dahin gibt es einiges zu überlegen: Wie lang ist der Weg? Wie viele Schritte braucht man? Was könnte unterwegs passieren? Vielleicht entstehen mehrere Stationen. Die Jugendlichen sollen mitplanen.
+
+Am 9. Dezember wird Bianca übrigens allein in die Schule kommen. Ich bin diesmal nicht dabei. Auch eine interessante Gelegenheit: Bianca wird Unterstützung brauchen, und vielleicht übernehmen die Jugendlichen noch mehr Aufgaben.
+
+Was uns bei unseren bisherigen Besuchen besonders freut, ist die Offenheit der Lehrkräfte. Sie empfangen uns freundlich, sind neugierig und bringen eigene Ideen ein. So können wir nach und nach weitere Klassen kennenlernen.
+
+<MediaFigure id="aequator-schule-2026-11-25-bianca-titania" lang="de" playsinline :width="960" :height="859" />
+
+Es bleibt spannend und schön!
+
+</article>
 
 <article class="chronicle-entry" aria-labelledby="besuch-2026-11-11">
 
